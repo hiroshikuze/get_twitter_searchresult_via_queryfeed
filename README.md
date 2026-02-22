@@ -1,4 +1,4 @@
-# get_twitter_searchresult_via_queryfeed
+# Get twitter searchresult via queryfeed
 
 About the keyword convert Twitter feed to json using [Queryfeed](https://queryfeed.net/ "Queryfeed") API.
 
@@ -44,6 +44,10 @@ MIT License.
 
 [hiroshikuze](https://github.com/hiroshikuze)
 
-## Donation
+## 💖 Support my work
+
+If you'd like to support my projects, please consider becoming a sponsor!
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/hiroshikuze)
 
 [Author's wish list by Amazon(Japanese)](https://www.amazon.jp/hz/wishlist/ls/5BAWD0LZ89V9?ref_=wl_share)
