@@ -44,6 +44,10 @@ MIT License.
 
 [hiroshikuze](https://github.com/hiroshikuze)
 
+## ⭐ Star this project
+
+[![GitHub Stars](https://img.shields.io/github/stars/hiroshikuze/get_twitter_searchresult_via_queryfeed?style=for-the-badge&logo=github&label=Stars&color=gold)](https://github.com/hiroshikuze/get_twitter_searchresult_via_queryfeed/stargazers)
+
 ## 💖 Support my work
 
 If you'd like to support my projects, please consider becoming a sponsor!
